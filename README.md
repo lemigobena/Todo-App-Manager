@@ -2,15 +2,6 @@
 
 A Flutter mobile application that allows users to manage tasks through CRUD operations using a REST API.
 
-## Overview
-
-This project demonstrates a scalable Flutter application using:
-
-- **Clean Architecture**: Separates code into Core, Data, Business Logic, and Presentation layers.
-- **Bloc State Management**: Uses `flutter_bloc` for handling states and events.
-- **Dio Networking**: Uses `dio` for robust API communication.
-- **DummyJSON API**: Integrates with `https://dummyjson.com/todos` for CRUD operations.
-
 ## Features
 
 - **Display Todos**: Fetch and list tasks from the API.
